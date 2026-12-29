@@ -21,3 +21,11 @@ Thumbs.db
 
 # Testing cache
 .pytest_cache/
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+.pgpass
+pgpass.conf
+desktop.ini
