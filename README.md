@@ -1,25 +1,38 @@
-# Python Practice and Experiments
+# Python-Learning-Lab
 
-A collection of Python exercises and early project work, including data structures and algorithms, object-oriented practice, and a supply-chain project.
+A collection of Python learning projects and practice exercises covering data structures and algorithms, object-oriented programming, SQL, and Django.
 
-## Repository guide
+## Repository contents
 
-- [DSA](DSA): Python exercises; some files, including `stack.py`, are placeholders.
-- [MLOps/oop](MLOps/oop): OOP assignment and practice scripts.
-- [practice](practice): Additional Python practice.
-- [supplychain-ai](supplychain-ai): Django project with its own requirements file and inventory app.
-- [src](src) and [tests](tests): Source and test directories.
-
-## Getting started
-
-Explore the folders above to find the scripts or project you want to work with. The Django project lists its dependencies in supplychain-ai/requirements.txt; inspect its settings before running it locally.
+- [`DSA/`](DSA/): data structures and algorithm exercises.
+- [`MLops/`](MLops/), [`OOP/`](OOP/), and [`practice/`](practice/): Python practice and object-oriented examples.
+- [`python/`](python/): Python fundamentals, including exception handling.
+- [`SQL/`](SQL/): example queries for filtering, sorting, aggregation, and other SQL basics.
+- [`Notes/`](Notes/): study notes.
+- [`supplychain-ai/`](supplychain-ai/): an early Django inventory project.
+- [`src/`](src/) and [`tests/`](tests/): project source and tests.
 
 ## Run an example
 
-From the repository root with Python installed, run `python DSA/binary.py`. The example searches for 60 and is expected to print index `5`.
+Run this from the repository root with Python installed:
 
-## Inventory tests
+```bash
+python DSA/binary_search/01_revision.py
+```
 
-The existing `tests/test_inventory.py` covers insufficient, excess, equal and negative stock using pytest.
+It prints the indexes for a found value, a missing value, and an empty list:
 
-In an isolated Python environment, install pytest with `python -m pip install pytest`. From the repository root, run `python -m pytest tests/test_inventory.py`. These instructions have not yet been verified in a clean environment.
+```text
+5
+-1
+-1
+```
+
+## Run the inventory tests
+
+Install pytest in your Python environment, then run:
+
+```bash
+python -m pip install pytest
+python -m pytest tests/test_inventory.py
+```
