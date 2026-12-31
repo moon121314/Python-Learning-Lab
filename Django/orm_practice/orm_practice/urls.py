@@ -17,7 +17,11 @@ Including another URLconf
 
 from django.contrib import admin
 from django.urls import path
+from employees.views import home
+from employees.views import home, employee_info
 
 urlpatterns = [
     path("admin/", admin.site.urls),
+    path("home/", home, name="home"),
+    path("employee/<int:employee_id>/", employee_info),
 ]
